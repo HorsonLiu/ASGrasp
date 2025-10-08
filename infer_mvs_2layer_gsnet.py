@@ -242,3 +242,6 @@ if __name__ == '__main__':
     ir2_path = f'./test_data/00100_0000_ir_r.png' 
     gg = eval.infer(rgb_path, ir1_path, ir2_path)
 
+    print("")
+    print(gg)
+    print("")
